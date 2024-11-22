@@ -13,6 +13,8 @@ import numpy as np
 from requests_toolbelt.multipart import decoder
 from twilio.rest import Client
 
+import utils.transport
+import utils.session
 dynamodb_table_name = "user"
 dynamodb = boto3.resource("dynamodb")
 table = dynamodb.Table(dynamodb_table_name)
